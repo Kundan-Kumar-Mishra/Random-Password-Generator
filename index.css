@@ -1,0 +1,131 @@
+body {
+    background-color: #151414;
+    color: aliceblue;
+    font-family: "Inter", sans-serif;
+}
+
+#container {
+    width: 95%;
+    max-width: 550px;
+    margin: 2rem auto 0 auto;
+    background-color: #083227;
+    padding: 55px 35px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+#title {
+    font-size: 40px;
+    font-weight: 800;
+    font-family: "Karla", sans-serif;
+    line-height: 40px;
+    margin: 0px;
+    letter-spacing: -2.5%;
+}
+
+#inner-title {
+    color: #D97706;
+}
+
+#message {
+    margin-top: 10px;
+    font-size: 20px;
+    color: #d5d4d8;
+}
+
+#password-settings-container {
+    margin-top: 40px;
+    color: #D97706;
+    font-weight: 600;
+}
+
+
+#password-settings-container .setting {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0px;
+}
+
+input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+}
+
+#generate-btn {
+    padding: 9px 17px;
+    border-radius: 6px;
+    background-color: #92400E;
+    border: none;
+    box-shadow: 0px 1px 2px 0 #00000000;
+    color: white;
+    font-size: 16px;
+    line-height: 24px;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+hr {
+    border: 1px solid #065F46;
+    margin: 35px 0px;
+}
+
+.display-password{
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+.input-ele {
+    border-radius: 6px;
+    font-size: 16px;
+    width: 211px;
+    box-sizing: border-box;
+    font-weight: 500;
+    line-height: 32px;
+    border: none;
+    outline: none;
+    text-align: center;
+    background-color: #094434;
+    padding: 4px;
+    color: #F59E0B;
+    cursor: pointer;
+}
+
+#generate-btn:hover {
+    background-color: #79370e;
+}
+
+@media screen and (max-width: 450px) {
+    #slider{
+        width: 100px;
+    }
+
+    #slider-label{
+        text-align: center;
+    }
+
+    #container{
+            padding: 35px 25px;
+            margin-top: 1rem;
+    }
+
+    #title{
+        line-height: 30px;
+        font-size: 35px;
+    }
+    #password-settings-container {
+        margin-top: 0px;
+    }
+    #password-settings-container .setting {
+        margin: 15px 0px;
+    }
+}
+
+@media screen and (min-width: 451px) and (max-width: 566px) {
+    #container{
+        padding: 45px 35px;
+        margin-top: 1rem;
+    }
+}
